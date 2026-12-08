@@ -534,6 +534,7 @@ def main():
        exit()
 
    casite = pywikibot.Site('ca')
+   pywikibot.config.user_agent_format = 'JorobotGenBD/1.0 (https://jorobot.toolforge.org/; Contacte: Usuari:Jorobot) Pywikibot'
    # Aquest serà el fitxer que gravarem, al subdirectori bd
    try:
        sortida = codecs.open("bd/efemerides_%02d.txt" % mes,'w',encoding='utf-8')

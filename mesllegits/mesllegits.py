@@ -232,6 +232,7 @@ def main():
    # Proves
    #crear_staging(u"Carles Sabater i Hernàndez","1234")
    #exit()
+   pywikibot.config.user_agent_format = 'JorobotMesllegits/1.0 (https://jorobot.toolforge.org/; Contacte: Usuari:Jorobot) Pywikibot'
    fout = open("./mesllegits.resultat","w")
    avui = datetime.date.today()
    ahir = avui + datetime.timedelta(days=-1)
