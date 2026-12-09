@@ -9,6 +9,8 @@ PATHVENV=/data/project/jorobot/periodics/efemerides/pyvenv_pel_batch
 
 # Un cop migrat a Kubernetes, s'engega un cop amb
 # toolforge-jobs run fer-efem --command "periodics/efemerides/fer_efem.sh" --image tf-python39 --schedule "0 15 * * 3"
+# Després de la migració a 3.13 s'engega amb
+# toolforge-jobs run fer-efem --command "periodics/efemerides/fer_efem.sh" --image python3.13 --schedule "0 15 * * 3"
 
 # i es treu del crontab
 

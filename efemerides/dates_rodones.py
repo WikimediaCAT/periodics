@@ -177,6 +177,8 @@ def main():
        gravar = False
 
    casite = pywikibot.Site('ca')
+   pywikibot.config.user_agent_format = 'JorobotEfemerides/1.0 (https://jorobot.toolforge.org/; Contacte: Usuari:Jorobot) Pywikibot'
+
    data = datetime.date(any_volgut,mes,dia)
    # obrim la base de dades que toca segons el mes
    fitx_efem = obrir_fitxerbd(mes)
