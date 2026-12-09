@@ -9,6 +9,8 @@ PATH=/bin:/usr/bin
 
 # Amb Kubernetes, s'engega un cop amb
 # toolforge-jobs run redir --command "periodics/mesllegits/redir_mesllegits.sh" --image tf-python39 --schedule "10 0 * * *"
+# Ara amb la 3.13 és
+# toolforge-jobs run redir --command "periodics/mesllegits/redir_mesllegits.sh" --image python3.13 --schedule "10 0 * * *"
 
 HOMEBOT=~/periodics/mesllegits
 #HOMEBOT=~/programes/periodics/mesllegits

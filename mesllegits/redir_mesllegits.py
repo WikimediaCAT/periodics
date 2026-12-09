@@ -14,6 +14,7 @@ def main():
    dirsta  = dirbase+'staging'
 
    casite = pywikibot.Site('ca')
+   pywikibot.config.user_agent_format = 'JorobotMesllegits/1.0 (https://jorobot.toolforge.org/; Contacte: Usuari:Jorobot) Pywikibot'
 
    # ho fem pels dos directoris, successivament
    for directori in dirbd,dirsta:
